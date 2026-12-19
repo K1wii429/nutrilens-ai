@@ -1,0 +1,262 @@
+[
+  {
+    "id": "gb-add-01",
+    "name": "苯甲酸钠",
+    "aliases": ["苯甲酸", "E211", "Sodium Benzoate"],
+    "category": "防腐剂",
+    "gb_code": "GB 2760 CNS 17.002",
+    "risk_level": "yellow",
+    "explanation": "常见酸性食品饮料防腐剂，国标限量内安全，但儿童及敏感人群不宜长期大量摄入含多种合成防腐剂的零食。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-02",
+    "name": "山梨酸钾",
+    "aliases": ["山梨酸", "E202", "Potassium Sorbate"],
+    "category": "防腐剂",
+    "gb_code": "GB 2760 CNS 17.004",
+    "risk_level": "green",
+    "explanation": "国际公认低毒高效防腐剂，进入人体可参与正常脂肪酸代谢，合规添加下安全性较高。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-03",
+    "name": "脱氢乙酸钠",
+    "aliases": ["脱氢乙酸", "Dehydroacetic Acid Sodium"],
+    "category": "防腐剂",
+    "gb_code": "GB 2760-2024",
+    "risk_level": "red",
+    "explanation": "新版 GB 2760-2024 已严格收紧其使用范围（如面包、糕点、淀粉制品等禁止使用），看到该配料建议重点留意产品品类与生产日期。",
+    "source": "GB 2760-2024 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-04",
+    "name": "亚硝酸钠",
+    "aliases": ["亚硝酸钾", "亚硝酸盐", "E250"],
+    "category": "护色剂/防腐剂",
+    "gb_code": "GB 2760 CNS 05.002",
+    "risk_level": "red",
+    "explanation": "常用于培根、火腿肠等加工肉制品中护色及抑菌，世界卫生组织提示应限制加工肉类频繁摄入，搭配富含维生素 C 的果蔬可降低亚硝胺生成风险。",
+    "source": "GB 2760 食品安全国家标准 / WHO 膳食建议"
+  },
+  {
+    "id": "gb-add-05",
+    "name": "阿斯巴甜",
+    "aliases": ["天门冬酰苯丙氨酸甲酯", "E951", "Aspartame"],
+    "category": "人工甜味剂",
+    "gb_code": "GB 2760 CNS 19.004",
+    "risk_level": "yellow",
+    "explanation": "低热量高倍代糖，需标注含苯丙氨酸（苯丙酮尿症患者禁用）；虽然每日允许摄入量内合规，控糖期仍建议逐步降低对强甜味的依赖。",
+    "source": "GB 2760 / JECFA 评估意见"
+  },
+  {
+    "id": "gb-add-06",
+    "name": "安赛蜜",
+    "aliases": ["乙酰磺胺酸钾", "E950", "Acesulfame Potassium"],
+    "category": "人工甜味剂",
+    "gb_code": "GB 2760 CNS 19.011",
+    "risk_level": "yellow",
+    "explanation": "无热量人工代糖，常与三氯蔗糖或阿斯巴甜复配使用，不直接升血糖但高频率饮用含代糖饮料可能维持甜食偏好。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-07",
+    "name": "三氯蔗糖",
+    "aliases": ["蔗糖素", "E955", "Sucralose"],
+    "category": "人工甜味剂",
+    "gb_code": "GB 2760 CNS 19.016",
+    "risk_level": "yellow",
+    "explanation": "甜度约为蔗糖 600 倍的无能量甜味剂，对血糖影响极小，但作为人工甜味剂不宜长期当水喝。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-08",
+    "name": "赤藓糖醇",
+    "aliases": ["E968", "Erythritol"],
+    "category": "糖醇类甜味剂",
+    "gb_code": "GB 2760 CNS 19.018",
+    "risk_level": "green",
+    "explanation": "天然发酵来源糖醇，热量极低、几乎不引起血糖波动且胃肠耐受度优于木糖醇，但单次过量仍可能引起轻度腹胀。",
+    "source": "GB 2760 / 营养与代糖指南"
+  },
+  {
+    "id": "gb-add-09",
+    "name": "甜蜜素",
+    "aliases": ["环己基氨基磺酸钠", "E952"],
+    "category": "人工甜味剂",
+    "gb_code": "GB 2760 CNS 19.002",
+    "risk_level": "yellow",
+    "explanation": "低成本人工合成甜味剂，多见于蜜饯、果冻和廉价饮料，部分品类有严格限量，建议减少高频摄入。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-10",
+    "name": "柠檬黄",
+    "aliases": ["E102", "Tartrazine"],
+    "category": "合成着色剂",
+    "gb_code": "GB 2760 CNS 08.005",
+    "risk_level": "yellow",
+    "explanation": "人工合成偶氮类色素，无营养价值，仅用于调色，儿童及对偶氮染料敏感人群建议减少摄入。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-11",
+    "name": "日落黄",
+    "aliases": ["E110", "Sunset Yellow"],
+    "category": "合成着色剂",
+    "gb_code": "GB 2760 CNS 08.006",
+    "risk_level": "yellow",
+    "explanation": "人工合成色素，常见于果味饮料、膨化零食和糖果，无营养增益，优先选择无人工色素产品。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-12",
+    "name": "诱惑红",
+    "aliases": ["E129", "Allura Red"],
+    "category": "合成着色剂",
+    "gb_code": "GB 2760 CNS 08.012",
+    "risk_level": "yellow",
+    "explanation": "人工合成红色素，合规限量内可用，但属于超加工零食典型特征，儿童尽量少食。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-13",
+    "name": "焦糖色",
+    "aliases": ["焦糖色素", "E150d", "氨法焦糖", "亚硫酸铵法焦糖"],
+    "category": "着色剂",
+    "gb_code": "GB 2760 CNS 08.107",
+    "risk_level": "yellow",
+    "explanation": "广泛用于可乐、酱油与烘焙食品，合规使用安全，但常伴随高糖或高钠调味食品出现。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-14",
+    "name": "植脂末",
+    "aliases": ["奶精", "氢化植物油", "部分氢化植物油", "精炼植物油", "人造奶油", "起酥油"],
+    "category": "油脂配料（反式脂肪风险）",
+    "gb_code": "GB 28050 反式脂肪酸条款",
+    "risk_level": "red",
+    "explanation": "若采用部分氢化工艺易含反式脂肪酸；即便营养表标示 0g（国标 <=0.3g/100g 可标为 0），饱和脂肪和热量依然偏高，心血管及减脂人群应尽量回避。",
+    "source": "GB 28050 预包装食品营养标签通则 / 中国居民膳食指南"
+  },
+  {
+    "id": "gb-add-15",
+    "name": "代可可脂",
+    "aliases": ["氢化棕榈仁油", "精炼代可可脂"],
+    "category": "油脂配料（饱和/反式脂肪风险）",
+    "gb_code": "GB 28050 营养标签风险",
+    "risk_level": "red",
+    "explanation": "常替代天然可可脂用于平价巧克力与涂层饼干，饱和脂肪占比高且可能含反式脂肪，远不如纯可可脂健康。",
+    "source": "GB 28050 / 膳食脂肪酸健康指南"
+  },
+  {
+    "id": "gb-add-16",
+    "name": "果葡糖浆",
+    "aliases": ["高果糖玉米糖浆", "玉米糖浆", "麦芽糖浆", "葡萄糖浆"],
+    "category": "精制添加糖",
+    "gb_code": "中国居民膳食指南 2022 控糖建议",
+    "risk_level": "red",
+    "explanation": "典型游离糖来源，吸收快、升糖与促进内脏脂肪合成风险高，控糖和减脂人群应避免其排在配料表前三位；每日添加糖建议不超过 25g。",
+    "source": "《中国居民膳食指南（2022）》"
+  },
+  {
+    "id": "gb-add-17",
+    "name": "麦芽糊精",
+    "aliases": ["Maltodextrin"],
+    "category": "高GI精制碳水配料",
+    "gb_code": "食品工业常用填充碳水",
+    "risk_level": "yellow",
+    "explanation": "虽非蔗糖但升糖指数（GI）极高，常用于固体饮料、蛋白棒和无糖麦片增稠填充，控糖人群需警惕隐形升糖。",
+    "source": "《中国食物成分表》及血糖生成指数参考"
+  },
+  {
+    "id": "gb-add-18",
+    "name": "谷氨酸钠",
+    "aliases": ["味精", "MSG", "E621"],
+    "category": "增味剂",
+    "gb_code": "GB 2760 CNS 12.001",
+    "risk_level": "green",
+    "explanation": "粮食发酵提取的鲜味氨基酸钠盐，安全性经过充分验证，但含一定钠元素，高血压及控盐人群需计入全日钠摄入。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-19",
+    "name": "呈味核苷酸二钠",
+    "aliases": ["I+G", "5'-呈味核苷酸二钠", "E635"],
+    "category": "增味剂",
+    "gb_code": "GB 2760 CNS 12.004",
+    "risk_level": "yellow",
+    "explanation": "与谷氨酸钠协同提鲜，正常人群合规食用安全；但因其含嘌呤核苷酸，高尿酸或痛风人群不宜高频大量食用重调味零食与浓汤料。",
+    "source": "GB 2760 / 成人高尿酸血症与痛风食养指南"
+  },
+  {
+    "id": "gb-add-20",
+    "name": "磷酸盐",
+    "aliases": ["三聚磷酸钠", "六偏磷酸钠", "焦磷酸钠", "磷酸二氢钠", "复合磷酸盐"],
+    "category": "水分保持剂/品质改良剂",
+    "gb_code": "GB 2760 CNS 15 类",
+    "risk_level": "yellow",
+    "explanation": "常用于火腿、速冻丸子与奶茶基底保持嫩滑，过量摄入无机磷会影响钙吸收，肾功能异常人群需注意控制。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-21",
+    "name": "卡拉胶",
+    "aliases": ["鹿角菜胶", "E407", "Carrageenan"],
+    "category": "增稠剂/稳定剂",
+    "gb_code": "GB 2760 CNS 20.007",
+    "risk_level": "green",
+    "explanation": "红藻提取的天然来源多糖增稠剂，广泛用于果冻、酸奶及肉制品，国标限量内安全；极少数肠易激人群大量食用可能略感不适。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-22",
+    "name": "黄原胶",
+    "aliases": ["汉生胶", "E415", "Xanthan Gum"],
+    "category": "增稠剂",
+    "gb_code": "GB 2760 CNS 20.009",
+    "risk_level": "green",
+    "explanation": "生物发酵水溶性膳食纤维类增稠剂，安全性高，常用于低脂沙拉酱和无麸质烘焙。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-23",
+    "name": "抗坏血酸",
+    "aliases": ["维生素C", "D-异抗坏血酸钠", "抗坏血酸钠", "E300"],
+    "category": "抗氧化剂/营养强化剂",
+    "gb_code": "GB 2760 CNS 04.014",
+    "risk_level": "green",
+    "explanation": "常见抗氧化剂，可防止果汁饮料褐变与油脂氧化，安全性极高。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-24",
+    "name": "柠檬酸",
+    "aliases": ["柠檬酸钠", "E330"],
+    "category": "酸度调节剂",
+    "gb_code": "GB 2760 CNS 01.101",
+    "risk_level": "green",
+    "explanation": "天然广泛存在的有机酸，人体三羧酸循环正常代谢物，合规添加安全性很高。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-25",
+    "name": "大豆磷脂",
+    "aliases": ["磷脂", "卵磷脂", "E322"],
+    "category": "乳化剂",
+    "gb_code": "GB 2760 CNS 10.015",
+    "risk_level": "green",
+    "explanation": "天然来源乳化剂，广泛用于巧克力、饼干和乳品，安全性高（大豆严重过敏人群需留意原料来源）。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  },
+  {
+    "id": "gb-add-26",
+    "name": "碳酸氢钠",
+    "aliases": ["小苏打", "膨松剂", "E500"],
+    "category": "膨松剂/酸度调节剂",
+    "gb_code": "GB 2760 CNS 01.304",
+    "risk_level": "green",
+    "explanation": "常见烘焙膨松剂，本身无毒无害，但会贡献一部分钠含量。",
+    "source": "GB 2760 食品安全国家标准 食品添加剂使用标准"
+  }
+]

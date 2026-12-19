@@ -1,0 +1,84 @@
+{
+  "foods": [
+    {"id": "fd-01", "name": "白米饭", "aliases": ["米饭", "大米饭", "蒸米饭"], "kcal": 116, "protein": 2.6, "carbs": 25.9, "fat": 0.3, "fiber": 0.3, "sodium_mg": 2, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-02", "name": "糙米饭/杂粮饭", "aliases": ["糙米饭", "杂粮饭", "黑米饭", "藜麦饭"], "kcal": 111, "protein": 2.8, "carbs": 23.0, "fat": 0.9, "fiber": 1.8, "sodium_mg": 4, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-03", "name": "馒头", "aliases": ["白馒头", "花卷"], "kcal": 223, "protein": 7.0, "carbs": 47.0, "fat": 1.1, "fiber": 1.3, "sodium_mg": 165, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-04", "name": "全麦面包", "aliases": ["全麦吐司", "欧包"], "kcal": 246, "protein": 8.5, "carbs": 45.2, "fat": 3.4, "fiber": 5.8, "sodium_mg": 380, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-05", "name": "水煮鸡蛋", "aliases": ["煮鸡蛋", "鸡蛋", "茶叶蛋"], "kcal": 144, "protein": 13.3, "carbs": 1.5, "fat": 8.8, "fiber": 0.0, "sodium_mg": 131, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-06", "name": "煎鸡蛋", "aliases": ["荷包蛋", "煎蛋"], "kcal": 209, "protein": 13.5, "carbs": 1.8, "fat": 16.2, "fiber": 0.0, "sodium_mg": 280, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-07", "name": "香煎鸡胸肉", "aliases": ["鸡胸肉", "水煮鸡胸", "烤鸡胸"], "kcal": 133, "protein": 24.6, "carbs": 0.6, "fat": 3.2, "fiber": 0.0, "sodium_mg": 240, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-08", "name": "宫保鸡丁", "aliases": ["宫保鸡"], "kcal": 182, "protein": 12.8, "carbs": 9.4, "fat": 10.6, "fiber": 1.2, "sodium_mg": 680, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-09", "name": "番茄炒蛋", "aliases": ["西红柿炒鸡蛋", "西红柿炒蛋"], "kcal": 104, "protein": 5.4, "carbs": 5.6, "fat": 6.8, "fiber": 0.7, "sodium_mg": 380, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-10", "name": "青椒肉丝", "aliases": ["青椒炒肉", "辣椒炒肉"], "kcal": 156, "protein": 10.2, "carbs": 4.8, "fat": 10.8, "fiber": 1.4, "sodium_mg": 590, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-11", "name": "鱼香肉丝", "aliases": ["鱼香肉"], "kcal": 175, "protein": 9.6, "carbs": 11.8, "fat": 10.1, "fiber": 1.6, "sodium_mg": 720, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-12", "name": "红烧肉", "aliases": ["东坡肉", "梅菜扣肉"], "kcal": 345, "protein": 11.4, "carbs": 7.8, "fat": 29.8, "fiber": 0.2, "sodium_mg": 640, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-13", "name": "蒜蓉西兰花", "aliases": ["清炒西兰花", "白灼西兰花", "西兰花"], "kcal": 52, "protein": 3.8, "carbs": 4.5, "fat": 2.2, "fiber": 2.6, "sodium_mg": 260, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-14", "name": "清炒时蔬", "aliases": ["清炒生菜", "耗油生菜", "清炒油麦菜", "清炒青菜", "清炒菠菜"], "kcal": 48, "protein": 1.8, "carbs": 3.2, "fat": 3.1, "fiber": 1.8, "sodium_mg": 310, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-15", "name": "麻婆豆腐", "aliases": ["麻辣豆腐", "家常豆腐"], "kcal": 124, "protein": 7.6, "carbs": 4.5, "fat": 8.4, "fiber": 0.9, "sodium_mg": 690, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-16", "name": "清蒸鲈鱼", "aliases": ["清蒸鱼", "鲈鱼", "清蒸鳜鱼"], "kcal": 112, "protein": 18.6, "carbs": 1.2, "fat": 3.4, "fiber": 0.1, "sodium_mg": 350, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-17", "name": "酸辣土豆丝", "aliases": ["清炒土豆丝", "土豆丝"], "kcal": 118, "protein": 2.1, "carbs": 17.5, "fat": 4.4, "fiber": 1.5, "sodium_mg": 490, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-18", "name": "牛肉面", "aliases": ["兰州拉面", "红烧牛肉面", "牛肉拉面"], "kcal": 135, "protein": 6.4, "carbs": 18.6, "fat": 3.8, "fiber": 0.9, "sodium_mg": 580, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-19", "name": "卤牛肉", "aliases": ["酱牛肉", "五香牛肉", "瘦牛肉"], "kcal": 158, "protein": 26.2, "carbs": 2.1, "fat": 4.8, "fiber": 0.0, "sodium_mg": 680, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-20", "name": "虾仁滑蛋", "aliases": ["滑蛋虾仁", "白灼虾", "大虾"], "kcal": 114, "protein": 14.5, "carbs": 1.8, "fat": 5.3, "fiber": 0.1, "sodium_mg": 410, "source": "常见中餐标准菜谱营养库"},
+    {"id": "fd-21", "name": "轻食鸡肉沙拉", "aliases": ["鸡胸肉沙拉", "蔬菜沙拉", "减脂轻食碗"], "kcal": 86, "protein": 8.4, "carbs": 6.2, "fat": 3.1, "fiber": 2.4, "sodium_mg": 240, "source": "轻食标准营养估算库"},
+    {"id": "fd-22", "name": "蒸玉米", "aliases": ["甜玉米", "糯玉米", "玉米棒"], "kcal": 112, "protein": 4.0, "carbs": 22.8, "fat": 1.2, "fiber": 2.9, "sodium_mg": 15, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-23", "name": "烤红薯", "aliases": ["蒸红薯", "紫薯", "地瓜"], "kcal": 106, "protein": 1.4, "carbs": 24.7, "fat": 0.2, "fiber": 2.4, "sodium_mg": 28, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-24", "name": "煎饼果子", "aliases": ["杂粮煎饼", "鸡蛋灌饼"], "kcal": 248, "protein": 7.8, "carbs": 34.5, "fat": 8.6, "fiber": 2.1, "sodium_mg": 520, "source": "常见中式早餐营养库"},
+    {"id": "fd-25", "name": "无糖豆浆", "aliases": ["豆浆", "现磨豆浆"], "kcal": 31, "protein": 3.0, "carbs": 1.2, "fat": 1.6, "fiber": 0.4, "sodium_mg": 12, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-26", "name": "原味酸奶", "aliases": ["希腊酸奶", "无糖酸奶", "酸奶"], "kcal": 72, "protein": 3.5, "carbs": 7.8, "fat": 2.9, "fiber": 0.0, "sodium_mg": 52, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-27", "name": "冰美式咖啡", "aliases": ["美式咖啡", "黑咖啡"], "kcal": 3, "protein": 0.2, "carbs": 0.4, "fat": 0.0, "fiber": 0.0, "sodium_mg": 5, "source": "常见饮品营养库"},
+    {"id": "fd-28", "name": "冰拿铁咖啡", "aliases": ["拿铁", "生椰拿铁", "牛奶咖啡"], "kcal": 48, "protein": 2.1, "carbs": 4.8, "fat": 2.2, "fiber": 0.0, "sodium_mg": 38, "source": "常见饮品营养库"},
+    {"id": "fd-29", "name": "全糖珍珠奶茶", "aliases": ["珍珠奶茶", "奶茶", "波霸奶茶"], "kcal": 95, "protein": 1.2, "carbs": 15.6, "fat": 3.1, "fiber": 0.2, "sodium_mg": 45, "source": "常见饮品营养库"},
+    {"id": "fd-30", "name": "炸鸡/脆皮鸡排", "aliases": ["炸鸡块", "鸡排", "麦乐鸡", "炸鸡腿"], "kcal": 278, "protein": 17.5, "carbs": 14.2, "fat": 16.8, "fiber": 0.4, "sodium_mg": 690, "source": "常见快餐营养库"},
+    {"id": "fd-31", "name": "烤三文鱼", "aliases": ["煎三文鱼", "三文鱼刺身", "三文鱼"], "kcal": 184, "protein": 20.4, "carbs": 0.2, "fat": 11.2, "fiber": 0.0, "sodium_mg": 95, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-32", "name": "黄瓜/拍黄瓜", "aliases": ["凉拌黄瓜", "黄瓜"], "kcal": 24, "protein": 0.9, "carbs": 3.4, "fat": 0.8, "fiber": 0.7, "sodium_mg": 240, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-33", "name": "燕麦片", "aliases": ["即食燕麦", "牛奶燕麦粥"], "kcal": 377, "protein": 13.7, "carbs": 66.9, "fat": 6.7, "fiber": 10.1, "sodium_mg": 6, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-34", "name": "苹果", "aliases": ["红富士", "青苹果"], "kcal": 53, "protein": 0.4, "carbs": 13.7, "fat": 0.2, "fiber": 1.7, "sodium_mg": 2, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-35", "name": "香蕉", "aliases": ["芭蕉"], "kcal": 93, "protein": 1.4, "carbs": 22.0, "fat": 0.2, "fiber": 1.2, "sodium_mg": 1, "source": "《中国食物成分表（第6版）》"},
+    {"id": "fd-36", "name": "原味薯片", "aliases": ["薯片", "膨化零食"], "kcal": 536, "protein": 6.5, "carbs": 52.8, "fat": 33.4, "fiber": 4.2, "sodium_mg": 540, "source": "常见预包装零食营养库"}
+  ],
+  "guidelines": [
+    {
+      "id": "gd-01",
+      "title": "中国居民膳食指南 2022：控盐与控油核心指标",
+      "source": "《中国居民膳食指南（2022）》",
+      "content": "成年人每天食盐不超过 5g（约折合钠 2000mg），烹调油控制在 25~30g。外卖与重口味炒菜往往隐形盐油偏高，可通过少蘸酱汁、涮去表面浮油降低摄入。"
+    },
+    {
+      "id": "gd-02",
+      "title": "中国居民膳食指南 2022：添加糖摄入上限",
+      "source": "《中国居民膳食指南（2022）》",
+      "content": "控制添加糖的摄入量，每天不超过 50g，最好控制在 25g 以下。含糖饮料、奶茶、烘焙糕点是精制糖的主要来源，控糖与减脂人群应优先选择无糖茶饮或白水。"
+    },
+    {
+      "id": "gd-03",
+      "title": "GB 28050 营养标签能量换算与反式脂肪标注规则",
+      "source": "GB 28050 预包装食品营养标签通则",
+      "content": "中国预包装食品营养成分表强制以千焦（kJ）标注能量，换算为千卡（kcal）需除以 4.184。当食品中反式脂肪酸含量 <= 0.3g/100g 时可标示为 0，因此需同时核对配料表是否含氢化植物油或植脂末。"
+    },
+    {
+      "id": "gd-04",
+      "title": "GB 28050 高钠、低脂与高蛋白声称标准",
+      "source": "GB 28050 预包装食品营养标签通则",
+      "content": "固体食品每 100g 脂肪 <= 3g 可称低脂，蛋白质 >= 12g 可称高蛋白，膳食纤维 >= 6g 可称高膳食纤维；每 100g 钠含量超过 600mg 通常属于高钠零食，一次食用一整包易接近全日钠上限的半数。"
+    },
+    {
+      "id": "gd-05",
+      "title": "减脂期膳食分配与饱腹感策略",
+      "source": "中国营养学会体重管理膳食指导",
+      "content": "减脂期建议每日维持 300~500 kcal 温和热量缺口，避免过度节食导致基础代谢下降；每餐保证优质蛋白（占全天约 25%~30% 供能）与 150~200g 非淀粉类蔬菜，主食粗细搭配并采用先菜后肉再主食的进食顺序。"
+    },
+    {
+      "id": "gd-06",
+      "title": "控糖人群进食顺序与低 GI 替换策略",
+      "source": "成人糖尿病与控糖食养指南",
+      "content": "控糖人群应减少精白米面与含糖饮料，将 1/3 至 1/2 主食替换为糙米、燕麦、杂豆或玉米；餐前先吃绿叶蔬菜和蛋白质可显著平缓餐后血糖峰值。"
+    },
+    {
+      "id": "gd-07",
+      "title": "增肌训练期营养配比建议",
+      "source": "运动营养膳食指南",
+      "content": "增肌期建议在每日总消耗（TDEE）基础上盈余 250~350 kcal，蛋白质摄入量达到每公斤体重 1.6~2.0g，训练前后重点补充易吸收碳水与优质蛋白（鸡胸、鱼虾、鸡蛋、乳清或豆制品）。"
+    }
+  ]
+}

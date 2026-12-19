@@ -1,0 +1,316 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* 晨光果园棱镜 · Sunlit Citrus & Botanical Prism */
+  --bg-chassis: #f4f8f3;
+  --bg-deck: #ffffff;
+  --bg-well: #e7f1ea;
+  --ink-primary: #15231b;
+  --ink-muted: #4a5f53;
+  --border-hairline: #d4e2d9;
+
+  /* 阳光蜜橘主操作强调色 + 鲜萃植绿生命力色 */
+  --accent-signal: #e85c24;
+  --accent-signal-hover: #cf4c18;
+  --accent-signal-soft: #fff0e8;
+  --accent-botanical: #158059;
+  --accent-dew: #22b3a2;
+
+  /* 食安交通灯语义通道 */
+  --lamp-safe: #118257;
+  --lamp-safe-bg: #e7f8ef;
+  --lamp-warn: #be6f0c;
+  --lamp-warn-bg: #fff4e0;
+  --lamp-danger: #d13228;
+  --lamp-danger-bg: #ffefee;
+
+  /* 宏量营养素生机通道色 */
+  --macro-protein: #158059;
+  --macro-carbs: #e5821f;
+  --macro-fat: #258899;
+}
+
+html,
+body {
+  background-color: var(--bg-chassis);
+  color: var(--ink-primary);
+  font-family: "Space Grotesk", "ChironHeiHK", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 棱光磨砂玻璃面板：高通透磨砂折射 + 顶边彩虹微光反射 + 柔和暖绿投影 */
+.instrument-panel {
+  position: relative;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(252, 254, 251, 0.72) 100%
+  );
+  -webkit-backdrop-filter: blur(22px) saturate(148%);
+  backdrop-filter: blur(22px) saturate(148%);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  border-radius: 18px;
+  box-shadow:
+    0 10px 30px -12px rgba(21, 58, 42, 0.12),
+    0 2px 6px rgba(21, 58, 42, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(21, 128, 89, 0.08);
+}
+
+.prism-rail-glass {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(247, 252, 248, 0.74) 100%
+  );
+  -webkit-backdrop-filter: blur(24px) saturate(155%);
+  backdrop-filter: blur(24px) saturate(155%);
+  border-color: rgba(255, 255, 255, 0.78);
+  box-shadow:
+    4px 0 24px -10px rgba(21, 64, 46, 0.09),
+    inset -1px 0 0 rgba(255, 255, 255, 0.85);
+}
+
+.instrument-well {
+  background: rgba(235, 245, 238, 0.62);
+  border: 1px solid rgba(21, 128, 89, 0.13);
+  border-radius: 12px;
+}
+
+/* 柔和晨光棱镜微网格（用于光学取景底面） */
+.optical-grid-bg {
+  background-image:
+    radial-gradient(circle at 18% 18%, rgba(120, 224, 114, 0.16), transparent 46%),
+    radial-gradient(circle at 86% 80%, rgba(255, 162, 74, 0.15), transparent 48%),
+    linear-gradient(to right, rgba(21, 90, 62, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 90, 62, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
+}
+
+/* 按钮卡扣微按压与高对比聚焦（严格无 transition: all） */
+.tactile-btn {
+  transition: background-color 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 100ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tactile-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.tactile-btn:focus-visible,
+.tactile-input:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+}
+
+/* 棱光按钮高光微扫 */
+.prism-cta {
+  background: linear-gradient(135deg, #f0672b 0%, #e04d19 100%);
+  box-shadow:
+    0 8px 20px -8px rgba(232, 92, 36, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.32);
+}
+.prism-cta:hover:not(:disabled) {
+  background: linear-gradient(135deg, #f57338 0%, #d44413 100%);
+  transform: translateY(-1px);
+  box-shadow:
+    0 12px 24px -8px rgba(232, 92, 36, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.38);
+}
+.prism-cta:active:not(:disabled) {
+  transform: scale(0.975);
+}
+
+/* ===== 液态玻璃幕帘上滑揭幕过渡（登录 -> 工作台） ===== */
+@keyframes auth-float-dissolve {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-34px) scale(0.97);
+    filter: blur(10px);
+  }
+}
+.auth-exiting {
+  animation: auth-float-dissolve 460ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+}
+
+@keyframes liquid-curtain-lift {
+  0% {
+    transform: translateY(105%);
+    opacity: 0.96;
+  }
+  38% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110%);
+    opacity: 0.92;
+  }
+}
+.liquid-curtain-wave {
+  animation: liquid-curtain-lift 860ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes workspace-curtain-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.workspace-enter {
+  animation: workspace-curtain-reveal 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.workspace-enter-delay-1 {
+  animation: workspace-curtain-reveal 560ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both;
+}
+.workspace-enter-delay-2 {
+  animation: workspace-curtain-reveal 560ms cubic-bezier(0.22, 1, 0.36, 1) 160ms both;
+}
+
+/* CSS 棱光流体兜底缓动动画（WebGL 降级时启用） */
+@keyframes prism-fallback-drift {
+  0% {
+    transform: translate3d(-2%, -1%, 0) scale(1.04);
+  }
+  50% {
+    transform: translate3d(2%, 2%, 0) scale(1.08);
+  }
+  100% {
+    transform: translate3d(-1%, 1%, 0) scale(1.04);
+  }
+}
+.prism-fallback-layer {
+  animation: prism-fallback-drift 16s ease-in-out infinite alternate;
+}
+
+/* DawnUI Odometer 滚轮数字列 */
+.odometer-col {
+  display: inline-flex;
+  flex-direction: column;
+  height: 1.15em;
+  overflow: hidden;
+  line-height: 1.15em;
+  vertical-align: top;
+}
+.odometer-reel {
+  display: flex;
+  flex-direction: column;
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+/* DawnUI Detent Stepper 限位回弹 */
+@keyframes detent-kick-up {
+  0% { transform: translateY(0); }
+  35% { transform: translateY(-4px); }
+  100% { transform: translateY(0); }
+}
+@keyframes detent-kick-down {
+  0% { transform: translateY(0); }
+  35% { transform: translateY(4px); }
+  100% { transform: translateY(0); }
+}
+.detent-kick-up {
+  animation: detent-kick-up 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.detent-kick-down {
+  animation: detent-kick-down 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* DawnUI AF Scanner 光学对焦扫描 */
+@keyframes af-sweep {
+  0% { transform: translateY(0%); opacity: 0.9; }
+  50% { transform: translateY(100%); opacity: 1; }
+  100% { transform: translateY(0%); opacity: 0.9; }
+}
+@keyframes af-hunt {
+  0% { transform: translate(-50%, -50%) scale(1.18); }
+  38% { transform: translate(-50%, -50%) scale(0.95); }
+  66% { transform: translate(-50%, -50%) scale(1.05); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+.af-scan-line {
+  animation: af-sweep 1.8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.af-reticle-hunt {
+  animation: af-hunt 1.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* 手风琴展开（grid-template-rows） */
+.collapsible-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.collapsible-grid[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+.collapsible-inner {
+  overflow: hidden;
+}
+
+.dial-arc {
+  transition: stroke-dashoffset 680ms cubic-bezier(0.22, 1, 0.36, 1),
+    stroke 220ms ease-out;
+}
+.scale-bar {
+  transform-origin: left center;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes deck-snap-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.deck-enter {
+  animation: deck-snap-in 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tactile-btn,
+  .odometer-reel,
+  .dial-arc,
+  .scale-bar,
+  .collapsible-grid {
+    transition: none !important;
+  }
+  .af-scan-line,
+  .af-reticle-hunt,
+  .deck-enter,
+  .detent-kick-up,
+  .detent-kick-down,
+  .auth-exiting,
+  .liquid-curtain-wave,
+  .workspace-enter,
+  .workspace-enter-delay-1,
+  .workspace-enter-delay-2,
+  .prism-fallback-layer {
+    animation: none !important;
+  }
+}
